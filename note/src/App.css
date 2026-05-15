@@ -1,0 +1,22 @@
+body
+{
+  background-color: rgb(250, 200, 200);
+  color: black;
+  display: flex;
+  justify-content: center;
+}
+
+h1{
+  color: rgb(66, 0, 0);
+}
+
+.inp
+{
+  width: 500px;
+  height: 50px;
+}
+.btn
+{
+  height: 50px;
+  margin-left: 50px;
+}

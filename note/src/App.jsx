@@ -50,10 +50,10 @@ function App() {
 
           <div key={index}>
 
-            {/* Heading */}
+            
             <h3>{item}</h3>
 
-            {/* Delete Button */}
+            
             <button
               onClick={() => deleteNote(index)}
             >
